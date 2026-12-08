@@ -122,20 +122,11 @@ Como um protótipo em constante evolução e desenvolvimento ativo, os próximos
 | *Workflow & CI/CD* | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) 
 ---
 
-## 🚀 Getting Started / Como Executar
+## 🚀 DEMONSTRATION / DEMONSTRAÇÃO
 
-```bash
-# Clone the repository / Clone o repositório
-git clone [https://github.com/meddlytime/nexxo-app.git](https://github.com/meddlytime/nexxo-app.git)
+[▶️ Watch the Nexxo App prototype demo on Google Drive](https://drive.google.com/file/d/1kGVPecUJe8hZtcIQ3ALbS3oS1kJjAYYB/view?usp=sharing)
 
-# Enter project directory / Entre no diretório
-cd nexxo-app
 
-# Install dependencies / Instale as dependências
-flutter pub get
-
-# Run the application / Execute a aplicação
-flutter run
 
 ```
 
