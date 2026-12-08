@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#-english">🇺🇸 English</a> | <a href="#-português">🇧🇷 Português</a>
+  <a href="#-english">🇺🇸 English</a> | <a href="#-português">🇧🇷 Português</a> | <a href="#-demo">Demo</a>
 </p>
 
 
@@ -121,14 +121,10 @@ Como um protótipo em constante evolução e desenvolvimento ativo, os próximos
 | *Backend & Cloud* | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
 | *Workflow & CI/CD* | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) 
 ---
-
+<a id="-demo"></a>
 ## 🚀 DEMONSTRATION / DEMONSTRAÇÃO
 
 [▶️ Watch the Nexxo App prototype demo on Google Drive](https://drive.google.com/file/d/1kGVPecUJe8hZtcIQ3ALbS3oS1kJjAYYB/view?usp=sharing)
-
-
-
-```
 
 ---
 
